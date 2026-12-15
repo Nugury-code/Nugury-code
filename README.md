@@ -63,7 +63,7 @@ ASTRA의 **권한 회수·방화벽 대응·AI 보고서는 팀원이 담당**�
 
 ### Certifications
 
-**네트워크관리사 2급** · 2026.12 최종합격
+**네트워크관리사 2급** · 2026.12 최종합격 · [취득확인서](https://nugury-code.github.io/seokyeon-portfolio/assets/certificates/network-admin-level2-public.pdf)
 
 <details><summary><b>이전 경험 · 영상 편집 프리랜서</b></summary>
 <p>고객 요구 확인, 수정 피드백 반영, 필요한 기능의 독학·적용을 경험했습니다.</p>
